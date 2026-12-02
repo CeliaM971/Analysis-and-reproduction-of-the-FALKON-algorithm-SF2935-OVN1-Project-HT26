@@ -1,0 +1,2 @@
+# Analysis-and-reproduction-of-the-FALKON-algorithm-SF2935-OVN1-Project-HT26
+FALKON is a kernel method designed to reduce the computational cost of Kernel Ridge Regression while maintaining its statistical accuracy. This work reproduces the algorithm on the MillionSongs dataset and compares the obtained results with those of the original paper. The effect of varying the number of Nyström centers is then investigated.
