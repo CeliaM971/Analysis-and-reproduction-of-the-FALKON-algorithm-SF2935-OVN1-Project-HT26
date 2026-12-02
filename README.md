@@ -13,3 +13,7 @@ Alessandro Rudi, Luigi Carratino, and Lorenzo Rosasco. "FALKON: An Optimal Large
 [Paper – arXiv:1705.10958](https://arxiv.org/abs/1705.10958)
 
 [Original MATLAB implementation](https://github.com/LCSL/FALKON_paper)
+
+Thierry Bertin-Mahieux, Daniel P. W. Ellis, Brian Whitman, and Paul Lamere. The million song dataset. In ISMIR, 2011.
+
+[YearPredictionMSD (subset of MillionSongs dataset)](https://archive.ics.uci.edu/dataset/203/yearpredictionmsd)
